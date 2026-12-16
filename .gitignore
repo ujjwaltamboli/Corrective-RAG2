@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+faiss_index/
+faiss_ml_book_index/
+*.tmp
+cached_relevance_scores.json
+rag_crag_answer_cache.json
+rag_crag_web_cache.json
